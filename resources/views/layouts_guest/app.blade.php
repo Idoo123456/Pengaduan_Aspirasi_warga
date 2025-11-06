@@ -18,13 +18,13 @@
     <link rel="stylesheet" href="{{ asset('template_guest/assets/vendor/remixicon/fonts/remixicon.css') }}">
 </head>
 
-<body class="fixed-top-navbar top-nav  ">
+<body class="fixed-top-navbar top-nav">
     <!-- loader Start -->
     <div id="loading">
-        <div id="loading-center">
-        </div>
+        <div id="loading-center"></div>
     </div>
     <!-- loader END -->
+
     <!-- Wrapper Start -->
     <div class="wrapper">
         <div class="iq-top-navbar">
@@ -46,10 +46,12 @@
                 </div>
             </div>
         </div>
+
         <div class="content-page">
             @yield('konten')
         </div>
     </div>
+
     <!-- Modal -->
     <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered" role="document">
@@ -109,10 +111,12 @@
             <div class="row">
                 <div class="col-lg-6">
                     <ul class="list-inline mb-0">
-                        <li class="list-inline-item"><a
-                                href="{{ asset('template_guest/backend/privacy-policy.html') }}">Privacy Policy</a></li>
-                        <li class="list-inline-item"><a
-                                href="{{ asset('template_guest/backend/terms-of-service.html') }}">Terms of Use</a></li>
+                        <li class="list-inline-item">
+                            <a href="{{ asset('template_guest/backend/privacy-policy.html') }}">Privacy Policy</a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="{{ asset('template_guest/backend/terms-of-service.html') }}">Terms of Use</a>
+                        </li>
                     </ul>
                 </div>
                 <div class="col-lg-6 text-right">
@@ -121,12 +125,86 @@
             </div>
         </div>
     </footer>
+
+    <!-- Tombol WhatsApp Floating -->
+    <div class="whatsapp-chat">
+        <a href="https://wa.me/6283862327274?text=Halo%20Admin,%20saya%20ingin%20bertanya%20tentang%20Calendify"
+           target="_blank"
+           class="whatsapp-button"
+           title="Chat WhatsApp">
+            <div class="whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="whatsapp-text">
+                <span>Chat Kami</span>
+            </div>
+        </a>
+    </div>
+
+    <style>
+    /* ======== WhatsApp Floating Button ======== */
+    .whatsapp-chat {
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .whatsapp-button {
+        display: flex;
+        align-items: center;
+        background-color: #25D366;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 50px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        overflow: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .whatsapp-icon {
+        background-color: #25D366;
+        padding: 14px 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 28px;
+        transition: all 0.3s ease;
+    }
+
+    .whatsapp-text {
+        background-color: #25D366;
+        padding: 10px 18px 10px 10px;
+        opacity: 0;
+        max-width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        transition: all 0.3s ease;
+        font-weight: 500;
+    }
+
+    .whatsapp-button:hover .whatsapp-text {
+        opacity: 1;
+        max-width: 150px;
+    }
+
+    .whatsapp-button:hover {
+        transform: scale(1.05);
+    }
+
+    .whatsapp-button:hover .whatsapp-icon {
+        background-color: #20b358;
+    }
+    </style>
+
     <!-- Backend Bundle JavaScript -->
     <script src="{{ asset('template_guest/assets/js/backend-bundle.min.js') }}"></script>
 
     <!-- Chart Custom JavaScript -->
     <script src="{{ asset('template_guest/assets/js/customizer.js') }}"></script>
-
 
     <!-- app JavaScript -->
     <script src="{{ asset('template_guest/assets/js/app.js') }}"></script>
