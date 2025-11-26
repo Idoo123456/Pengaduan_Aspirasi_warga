@@ -11,7 +11,7 @@ use App\Http\Controllers\PengaduanController;
 use App\Http\Controllers\PenilaianController;
 
 Route::get('/', function () {
-    return redirect()->route('guest.login');
+    return view('index');
 });
 
 Route::middleware('guest')->group(function () {

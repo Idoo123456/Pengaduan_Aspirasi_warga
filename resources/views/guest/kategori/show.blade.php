@@ -1,4 +1,4 @@
-@extends('layouts_admin.app')
+@extends('layouts_guest.app')
 
 @section('konten')
     <div class="row">
@@ -9,7 +9,7 @@
                         <h4 class="card-title mb-0">Detail Kategori Pengaduan</h4>
                     </div>
                     <div class="invoice-btn">
-                        <a href="{{ route('admin.kategori-pengaduan.index') }}" class="btn btn-light">
+                        <a href="{{ route('guest.kategori-pengaduan.index') }}" class="btn btn-light">
                             <i class="las la-arrow-left"></i> Kembali
                         </a>
                     </div>
@@ -65,10 +65,10 @@
 
                     <div class="row mt-4">
                         <div class="col text-center">
-                            <a href="{{ route('admin.kategori-pengaduan.edit', $kategori->id) }}" class="btn btn-primary">
+                            <a href="{{ route('guest.kategori-pengaduan.edit', $kategori->id) }}" class="btn btn-primary">
                                 <i class="las la-edit"></i> Edit Kategori
                             </a>
-                            <a href="{{ route('admin.kategori-pengaduan.destroy', $kategori->id) }}"
+                            <a href="{{ route('guest.kategori-pengaduan.destroy', $kategori->id) }}"
                                 class="btn btn-danger delete-btn" data-id="{{ $kategori->id }}">
                                 <i class="las la-trash"></i> Hapus
                             </a>

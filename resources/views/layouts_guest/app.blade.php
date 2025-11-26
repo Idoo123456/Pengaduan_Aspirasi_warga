@@ -23,10 +23,42 @@
         rel="stylesheet" />
         <link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css">
     <!-- Tombol WhatsApp melayang -->
-<a href="https://wa.me/+6283862327274"
-   target="_blank"
-   class="position-fixed bottom-0 end-0 m-4 p-3 bg-success text-white rounded-circle shadow-lg"
-   style="z-index: 9999; font-size: 24px;">
+<link rel="stylesheet" href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+
+<style>
+.wa-glass {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    /* Background semi-transparan + Blur */
+    background: rgba(37, 211, 102, 0.25);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
+    color: #25D366; /* Icon tetap hijau terang */
+    border-radius: 50%;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    transition: all 0.3s ease;
+}
+
+.wa-glass:hover {
+    background: #25D366;
+    color: white;
+    transform: rotate(15deg) scale(1.1); /* Sedikit memutar saat hover */
+    box-shadow: 0 8px 32px 0 rgba(37, 211, 102, 0.4);
+}
+</style>
+
+<a href="https://wa.me/6283862327274" target="_blank" class="wa-glass">
     <i class="lab la-whatsapp"></i>
 </a>
 

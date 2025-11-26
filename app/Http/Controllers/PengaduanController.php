@@ -30,14 +30,17 @@ class PengaduanController extends Controller
     // Halaman riwayat pengaduan
     // ==============================
     public function riwayat(Request $request)
-    {
-        $title = "Riwayat Pengaduan";
-        $pengaduan = Pengaduan::with(['warga', 'kategori', 'media'])
-            ->where('warga_id', auth()->user()->warga->warga_id ?? 0)
-            ->latest()->get();
+{
+    $title = "Riwayat Pengaduan";
 
-        return view('guest.pengaduan.index', compact('pengaduan','title'));
-    }
+    // Gunakan get() untuk mengambil SEMUA data agar bisa dihandle JS
+    $pengaduan = Pengaduan::with(['warga', 'kategori', 'media'])
+        ->latest()
+        ->get(); 
+
+    return view('guest.pengaduan.index', compact('pengaduan', 'title'));
+}
+
 
     // ==============================
     // Halaman detail pengaduan
